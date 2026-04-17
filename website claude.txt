@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EM marketing — Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">EM marketing</h1>
+      <nav class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#results">Results</a>
+        <a href="#booking" class="cta">Book consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Top area -->
+    <section class="hero">
+      <div class="hero-left">
+        <h2>On scale your e‑commerce with paid ads & email</h2>
+        <p>Performance-focused marketing : Meta Ads, Klaviyo flows, CRO et growth.</p>
+        <div class="buttons">
+          <button id="okBtn" class="btn primary">OK — Comment on travaille</button>
+          <a href="#booking" class="btn outline large">Book consultation for your brand or work with us</a>
+        </div>
+      </div>
+
+      <div class="hero-right dashboard">
+        <h3>Dashboard (aperçu)</h3>
+        <div class="kpis">
+          <div class="kpi">
+            <div class="kpi-title">Ventes</div>
+            <div id="kpi-sales" class="kpi-value">—</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-title">Total €</div>
+            <div id="kpi-revenue" class="kpi-value">—</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-title">Commandes</div>
+            <div id="kpi-orders" class="kpi-value">—</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-title">Conversion</div>
+            <div id="kpi-cr" class="kpi-value">—</div>
+          </div>
+        </div>
+        <small class="muted">Données live (exemple/mock). Connecte Shopify pour voir les vraies données.</small>
+      </div>
+    </section>
+
+    <!-- Results area -->
+    <section id="results" class="results">
+      <h3>Résultats publicitaires & Email</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>Meta Ads — Client A</h4>
+          <p class="muted">Campagne: Acquisition</p>
+          <ul>
+            <li>Budget: €5,000</li>
+            <li>ROAS: 4.6x</li>
+            <li>Conversions: 320</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4>Meta Ads — Client B</h4>
+          <p class="muted">Campagne: Retargeting</p>
+          <ul>
+            <li>Budget: €2,200</li>
+            <li>ROAS: 6.1x</li>
+            <li>CPA: €8.50</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4>Klaviyo — Email flows</h4>
+          <p class="muted">SLS / Welcome / Abandon cart</p>
+          <ul>
+            <li>Revenue généré (30j): €12,340</li>
+            <li>Open rate moyen: 38%</li>
+            <li>Conversion email: 3.8%</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+      <h3>Nos services</h3>
+      <div class="service-grid">
+        <div class="service">
+          <h4>Paid Ads (Meta)</h4>
+          <p>Acquisition & retargeting, creative testing, optimisation ROAS.</p>
+        </div>
+        <div class="service">
+          <h4>Email & Automations (Klaviyo)</h4>
+          <p>Flows SLS, lifecycle, segmentation, A/B tests.</p>
+        </div>
+        <div class="service">
+          <h4>CRO & Analytics</h4>
+          <p>Audit UX, funnel optimisation, intégration analytics & tracking.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+      <h3>Testimonials</h3>
+      <blockquote>
+        « EM marketing a doublé notre ROAS en 3 mois — super équipe. » — Client X
+      </blockquote>
+      <blockquote>
+        « Email flows + SLS = revenu récurrent additionnel. » — Client Y
+      </blockquote>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking" class="booking">
+      <h3>Book a consultation</h3>
+      <p>Choisis une date et on t’appelle pour audit gratuit.</p>
+      <form id="bookingForm" class="booking-form">
+        <input type="text" name="name" placeholder="Nom" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <select name="service">
+          <option>Paid Ads</option>
+          <option>Email / Klaviyo</option>
+          <option>Audit & CRO</option>
+        </select>
+        <button type="submit" class="btn primary">Book consultation</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© EM marketing — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <div id="okModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" id="closeOk">✕</button>
+      <h3>Comment on travaille — EM marketing</h3>
+      <p>Audit → Testing créatifs → Scaling campagnes → Automations email & SLS → Reporting mensuel.</p>
+      <p>On combine Meta Ads + Klaviyo + CRO pour maximiser LTV et ROAS.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+:root{--accent:#0f62fe;--bg:#f7f8fb;--muted:#667085}
+*{box-sizing:border-box}body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:#0b1220}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{margin:0;padding:14px 0;font-size:20px}
+.main-nav a{margin-left:16px;color:#0b1220;text-decoration:none}
+.main-nav .cta{background:var(--accent);color:#fff;padding:8px 12px;border-radius:6px}
+.hero{display:flex;gap:20px;padding:28px 0}
+.hero-left{flex:1}
+.hero-right{width:380px;background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(14,30,37,0.06)}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+.kpi{background:#f3f6ff;padding:10px;border-radius:8px}
+.kpi-title{font-size:12px;color:var(--muted)}
+.kpi-value{font-weight:700;font-size:18px;margin-top:6px}
+.btn{padding:10px 14px;border-radius:8px;border:0;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.outline{background:transparent;border:1px solid #ddd;color:#0b1220}
+.results .cards{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.card{background:#fff;padding:14px;border-radius:8px;width:calc(33% - 8px);min-width:220px;box-shadow:0 6px 18px rgba(14,30,37,0.04)}
+.services .service-grid{display:flex;gap:12px;flex-wrap:wrap}
+.service{background:#fff;padding:14px;border-radius:8px;flex:1;min-width:200px}
+.testimonials blockquote{background:#fff;padding:14px;border-radius:8px}
+.booking-form{display:flex;gap:8px;flex-wrap:wrap}
+.booking-form input,.booking-form select{padding:10px;border-radius:8px;border:1px solid #e6e9ee;width:200px}
+.site-footer{padding:24px;text-align:center;color:var(--muted);margin-top:32px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-content{background:#fff;padding:22px;border-radius:10px;max-width:600px;position:relative}
+.modal .close{position:absolute;top:10px;right:10px;border:0;background:transparent;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+@media(max-width:900px){.hero{flex-direction:column}.hero-right{width:100%}}
+// mock initial dashboard values — remplacer avec fetch API réelles
+const mockData = {
+  sales: 842,
+  revenue: 45320.50,
+  orders: 298,
+  conversion: 2.9
+};
+
+function formatCurrency(x){ return '€' + x.toLocaleString(undefined,{minimumFractionDigits:0,maximumFractionDigits:0}) }
+function setKpis(d){
+  document.getElementById('kpi-sales').textContent = d.sales;
+  document.getElementById('kpi-revenue').textContent = formatCurrency(d.revenue);
+  document.getElementById('kpi-orders').textContent = d.orders;
+  document.getElementById('kpi-cr').textContent = d.conversion + '%';
+}
+setKpis(mockData);
+
+// Modal OK
+const okBtn = document.getElementById('okBtn');
+const okModal = document.getElementById('okModal');
+const closeOk = document.getElementById('closeOk');
+okBtn.addEventListener('click', ()=> okModal.classList.remove('hidden'));
+closeOk.addEventListener('click', ()=> okModal.classList.add('hidden'));
+
+// Booking form simple handler (à remplacer par API)
+document.getElementById('bookingForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  alert('Merci ! Nous vous contacterons pour confirmer la consultation.');
+  e.target.reset();
+});
+
+/* Instructions pour remplacer mock par données réelles:
+   - Shopify: appeler votre back-end qui utilise Shopify Admin API (orders, transactions).
+     endpoints utiles: /admin/api/2024-10/orders.json, /admin/api/2024-10/reports
+   - Meta Ads: récupérer insights via Marketing API (ads insights).
+   - Klaviyo: utiliser l'API Lists & Metrics pour pulls revenue par flows.
+   => Pour la sécurité, appelle ces APIs côté serveur (Node/Express, PHP) puis renvoie JSON au front.
+*/
